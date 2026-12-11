@@ -68,7 +68,9 @@ const config: ExpoConfig = {
     versionCode: 1,
     permissions: ['android.permission.INTERNET'],
     adaptiveIcon: {
-      backgroundColor: '#E6F4FE',
+      // Matches the navy gradient in android-icon-background.png
+      // (sources and generator: assets/icon-source/).
+      backgroundColor: '#102A43',
       foregroundImage: './assets/android-icon-foreground.png',
       backgroundImage: './assets/android-icon-background.png',
       monochromeImage: './assets/android-icon-monochrome.png',
